@@ -8,14 +8,14 @@
 
 | № | Тапсырма | Файлдар |
 |---|---|---|
-| 08 | Practical Work 08 | Word, Jupyter Notebook |
-| 09 | Practical Work 09 | Word, Jupyter Notebook |
-| 10 | Practical Work 10 | Word, Jupyter Notebook |
-| 11 | Practical Work 11 | Word, Jupyter Notebook |
-| 12 | Practical Work 12 | Word, Jupyter Notebook |
-| 13 | Practical Work 13 | Word, Jupyter Notebook |
-| 14 | Practical Work 14 | Word, Jupyter Notebook |
-| 15 | Practical Work 15 | Python жобасы, тесттер және GitHub Actions |
+| 08 | Практикалық тапсырма 08 | Word, Jupyter Notebook |
+| 09 | Практикалық тапсырма 09 | Word, Jupyter Notebook |
+| 10 | Практикалық тапсырма 10 | Word, Jupyter Notebook |
+| 11 | Практикалық тапсырма 11 | Word, Jupyter Notebook |
+| 12 | Практикалық тапсырма 12 | Word, Jupyter Notebook |
+| 13 | Практикалық тапсырма 13 | Word, Jupyter Notebook |
+| 14 | Практикалық тапсырма 14 | Word, Jupyter Notebook |
+| 15 | Практикалық тапсырма 15 | Python жобасы, тесттер және GitHub Actions |
 
 ## Репозиторий құрылымы
 
