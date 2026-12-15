@@ -1,4 +1,4 @@
-name: Python Tests
+﻿name: Python Tests
 
 on:
   push:
@@ -9,6 +9,10 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: ./Practical-15
 
     steps:
       - name: Checkout repository
